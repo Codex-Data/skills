@@ -6,7 +6,7 @@ description: >-
   queries, not mutations or subscriptions.
 metadata:
   author: codex-data
-  version: "1.1"
+  version: "1.2"
 ---
 
 # Codex Machine Payment Protocol (MPP)
@@ -34,6 +34,7 @@ Use this skill when the [Codex](https://www.codex.io) Supergraph returns a `402 
 
 - Never print raw credentials.
 - Only use MPP for `query` operations.
+- When your answer names a token, pair, wallet or transaction, link it on Codex Scan: `https://scan.codex.io/{networkId}/address/{address}` or `https://scan.codex.io/{networkId}/tx/{hash}` (the network id redirects to the chain page). Details in the codex-supergraph skill, "Link to Codex Scan".
 - **Before constructing any query**, read `references/query-templates.md` below for the correct GraphQL schema. Do not guess query or field names.
 
 ## References
@@ -51,3 +52,4 @@ Use this skill when the [Codex](https://www.codex.io) Supergraph returns a `402 
 - Website: [www.codex.io](https://www.codex.io)
 - Documentation: [docs.codex.io](https://docs.codex.io)
 - Get an API key: [dashboard.codex.io/signup](https://dashboard.codex.io/signup)
+- Block explorer: [scan.codex.io](https://scan.codex.io)
