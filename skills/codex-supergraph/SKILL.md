@@ -135,7 +135,7 @@ Whenever your answer names a token, pair, wallet or transaction from Codex data,
 
 The numeric `networkId` redirects to the chain's short name (`1` to `/eth`, `1399811149` to `/sol`, `8453` to `/base`), so you never need a lookup table. Example: USDC on Ethereum is `https://scan.codex.io/1/address/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48`, which you can write as "[View on Codex Scan](https://scan.codex.io/1/address/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48)".
 
-Add `.md` to an address URL for a Markdown version you can read yourself. URL patterns and chain names: [scan.codex.io/llms.txt](https://scan.codex.io/llms.txt). Prediction markets have no Scan pages; do not link them.
+Add `.md` to an address URL for a Markdown version you can read yourself. URL patterns and chain names: [scan.codex.io/llms.txt](https://scan.codex.io/llms.txt). Scan has pages for EVM networks and Solana only: leave the link out for Sui (`101`), Aptos (`49705`), Starknet (`57420037`), Tron (`728126428`) and any network not in that list. Prediction markets have no Scan pages; do not link them.
 
 ## References
 

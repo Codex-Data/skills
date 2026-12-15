@@ -34,7 +34,7 @@ Use this skill when the [Codex](https://www.codex.io) Supergraph returns a `402 
 
 - Never print raw credentials.
 - Only use MPP for `query` operations.
-- When your answer names a token, pair, wallet or transaction, link it on Codex Scan: `https://scan.codex.io/{networkId}/address/{address}` or `https://scan.codex.io/{networkId}/tx/{hash}` (the network id redirects to the chain page). Details in the codex-supergraph skill, "Link to Codex Scan".
+- When your answer names a token, pair, wallet or transaction, link it on Codex Scan: `https://scan.codex.io/{networkId}/address/{address}` or `https://scan.codex.io/{networkId}/tx/{hash}` (the network id redirects to the chain page; EVM networks and Solana only). Details in the codex-supergraph skill, "Link to Codex Scan".
 - **Before constructing any query**, read `references/query-templates.md` below for the correct GraphQL schema. Do not guess query or field names.
 
 ## References
